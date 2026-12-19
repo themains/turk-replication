@@ -1,0 +1,32 @@
+# Generated from https://github.com/soodoku/soodoku.github.io/blob/main/research/catalog.json
+# Edit the catalog, not this file.
+cff-version: 1.2.0
+message: If you use these materials, please cite the paper.
+title: "Replication materials for: The Micro-Task Market for Lemons: Data Quality on Amazon's Mechanical Turk"
+authors:
+  - given-names: "Doug"
+    family-names: "Ahler"
+  - given-names: "Carrie"
+    family-names: "Roush"
+  - given-names: "Gaurav"
+    family-names: "Sood"
+repository-code: "https://github.com/themains/turk-replication"
+url: "https://gsood.com/research/the-micro-task-market-for-lemons-collecting-data-on-amazon-s-mechanical-turk/"
+preferred-citation:
+  type: article
+  title: "The Micro-Task Market for Lemons: Data Quality on Amazon's Mechanical Turk"
+  authors:
+    - given-names: "Doug"
+      family-names: "Ahler"
+    - given-names: "Carrie"
+      family-names: "Roush"
+    - given-names: "Gaurav"
+      family-names: "Sood"
+  journal: "Political Science Research and Methods"
+  volume: "13"
+  issue: "1"
+  start: "1"
+  end: "20"
+  year: 2025
+  doi: "10.1017/psrm.2021.57"
+  url: "https://doi.org/10.1017/psrm.2021.57"
