@@ -35,7 +35,7 @@ check: paper lint test
 
 ci-docker:
 	docker run --rm -e TURK_CORES -e RENV_PATHS_CACHE=/project/renv/cache -v "$(CURDIR):/project" -w /project rocker/r-ver:4.6.0 \
-		bash -lc 'apt-get update && apt-get install -y --no-install-recommends make cmake pandoc libxml2-dev libuv1-dev poppler-utils latexmk texlive-xetex texlive-latex-extra texlive-fonts-recommended lmodern && make restore check'
+		bash -lc 'apt-get update && apt-get install -y --no-install-recommends make cmake pandoc libxml2-dev libuv1-dev poppler-utils latexmk texlive-xetex texlive-latex-extra texlive-fonts-recommended texlive-fonts-extra lmodern && make restore check'
 
 clean:
 	cd ms && latexmk -C main.tex
